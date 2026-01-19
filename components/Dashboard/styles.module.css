@@ -324,17 +324,87 @@
   letter-spacing: -0.32px;
 }
 
+/* Section Header */
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.sectionTitle {
+  color: #545F71;
+  font-family: Inter, -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 36px;
+  letter-spacing: -0.56px;
+  margin: 0;
+}
+
+/* Users Section */
+.usersSection {
+  width: 100%;
+}
+
+/* Status Badge */
+.statusBadge {
+  display: inline-flex;
+  padding: 4px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  letter-spacing: -0.28px;
+}
+
+.statusActive {
+  background: #ECFDF5;
+  color: #059669;
+}
+
+.statusInactive {
+  background: #FEF2F2;
+  color: #DC2626;
+}
+
+/* Events Section */
+.eventsSection {
+  width: 100%;
+}
+
+/* Empty State */
+.emptyState {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 300px;
+  border-radius: 12px;
+  background: #FFF;
+  border: 1px solid #D1D5DB;
+}
+
+.emptyStateText {
+  color: #9BA5B7;
+  font-family: Inter, -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 22px;
+  letter-spacing: -0.32px;
+  margin: 0;
+}
+
 /* Responsive adjustments */
 @media (max-width: 1280px) {
   .mainContent {
     max-width: calc(100% - 337px - 25px);
   }
-  
+
   .tableContainer {
     width: 100%;
     max-width: 901px;
   }
-  
+
   .table {
     width: 100%;
   }
@@ -345,23 +415,23 @@
     height: auto;
     min-height: 100vh;
   }
-  
+
   .topNav {
     flex-direction: column;
     height: auto;
     gap: 12px;
     padding: 12px;
   }
-  
+
   .topNavLeft {
     width: 100%;
   }
-  
+
   .searchContainer {
     width: 100%;
     max-width: 100%;
   }
-  
+
   .sideNav {
     position: relative;
     left: 0;
@@ -371,7 +441,7 @@
     margin: 12px;
     margin-bottom: 0;
   }
-  
+
   .mainContent {
     position: relative;
     left: 0;
@@ -380,20 +450,26 @@
     max-width: 100%;
     padding: 12px;
   }
-  
+
   .accountSummaryCards {
     flex-direction: column;
     gap: 16px;
   }
-  
+
   .accountCard {
     width: 100%;
   }
-  
+
+  .sectionHeader {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
   .tableContainer {
     overflow-x: auto;
   }
-  
+
   .table {
     min-width: 600px;
   }
