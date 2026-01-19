@@ -1,5 +1,5 @@
 "use client";
-import React from "react";
+import React, { useState } from "react";
 import styles from "./styles.module.css";
 
 interface TableRow {
@@ -9,15 +9,35 @@ interface TableRow {
   jobTitle: string;
 }
 
+interface User {
+  id: number;
+  name: string;
+  email: string;
+  status: string;
+  joinDate: string;
+  role: string;
+}
+
 interface DashboardProps {
   balance?: string;
 }
 
 function Dashboard({ balance = "$ 1,893.44" }: DashboardProps) {
+  const [activeTab, setActiveTab] = useState("dashboard");
+
   const tableData: TableRow[] = [
     { id: 1, name: "Darlene Robertson", dateOfBirth: "02/07/1971", jobTitle: "Dog Trainer" },
     { id: 2, name: "Ronald Richards", dateOfBirth: "28/03/1968", jobTitle: "Marketing Head" },
     { id: 3, name: "Jenone Bell", dateOfBirth: "12/08/1985", jobTitle: "President of Sales" },
+  ];
+
+  const usersData: User[] = [
+    { id: 1, name: "Alice Johnson", email: "alice.johnson@example.com", status: "Active", joinDate: "Jan 15, 2024", role: "Admin" },
+    { id: 2, name: "Bob Smith", email: "bob.smith@example.com", status: "Active", joinDate: "Feb 20, 2024", role: "Editor" },
+    { id: 3, name: "Carol Davis", email: "carol.davis@example.com", status: "Inactive", joinDate: "Mar 10, 2024", role: "Viewer" },
+    { id: 4, name: "David Wilson", email: "david.wilson@example.com", status: "Active", joinDate: "Apr 5, 2024", role: "Editor" },
+    { id: 5, name: "Emma Brown", email: "emma.brown@example.com", status: "Active", joinDate: "May 12, 2024", role: "Admin" },
+    { id: 6, name: "Frank Miller", email: "frank.miller@example.com", status: "Inactive", joinDate: "Jun 22, 2024", role: "Viewer" },
   ];
 
   return (
